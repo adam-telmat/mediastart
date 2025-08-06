@@ -295,7 +295,7 @@ const GrowthSection: React.FC = () => {
                   >
                     <div className={`
                       bg-gradient-to-b from-mediastart-purple to-mediastart-accent
-                      ${index === 0 ? 'w-32 h-24' : index === 1 ? 'w-24 h-20' : 'w-16 h-16'}
+                      ${index === 0 ? 'w-32 h-24' : index === 1 ? 'w-24 h-20' : 'w-28 h-20'}
                       rounded-lg flex items-center justify-center mb-4 mx-auto
                     `}>
                       <div className="text-center">

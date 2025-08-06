@@ -52,7 +52,7 @@ const NavigationBar: React.FC = () => {
             <img 
               src="/mediastart-logo.png" 
               alt="MediaStart" 
-              className="h-10 w-auto"
+              className="h-8 w-auto opacity-80"
               onError={(e) => {
                 // Fallback if logo doesn't load
                 const target = e.currentTarget as HTMLImageElement;

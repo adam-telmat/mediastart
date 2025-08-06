@@ -7,6 +7,7 @@ import ICPSection from './components/ICPSection'
 import PersonasSection from './components/PersonasSection'
 import GrowthSection from './components/GrowthSection'
 import RoadmapSection from './components/RoadmapSection'
+import InnovationsSection from './components/InnovationsSection'
 
 import Footer from './components/Footer'
 import LoadingScreen from './components/LoadingScreen'
@@ -57,6 +58,7 @@ function App() {
             <PersonasSection />
             <GrowthSection />
             <RoadmapSection />
+            <InnovationsSection />
 
           </main>
 
